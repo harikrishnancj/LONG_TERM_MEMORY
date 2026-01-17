@@ -1,0 +1,16 @@
+env/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+.venv
+venv/
+ENV/
+vcs.xml
+.idea/
+.vscode/
